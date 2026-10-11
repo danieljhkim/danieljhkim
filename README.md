@@ -10,8 +10,6 @@ local-first tools for working with coding agents.
   gates, and every run ends in a pull request with an audit log. Works with Claude Code, Codex,
   Cursor, Copilot and others.
   `brew install constellation-works/tap/orbit`
-- **[pulsar](https://github.com/constellation-works/pulsar)**: an MCP server that lets agents post
-  to X as a human-authorized account without ever holding the credentials.
 - Work in progress: [nebula](https://github.com/constellation-works/nebula) (idea lineage graph),
   [orbit-graph](https://github.com/constellation-works/orbit-graph) (code graph indexing),
   [orbit-research](https://github.com/constellation-works/orbit-research) (reproducible research
