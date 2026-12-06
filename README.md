@@ -8,8 +8,7 @@ tools for working with coding agents. No telemetry.
 
 - **[orbit](https://github.com/constellation-works/orbit)**: a local-first software factory for
   AI coding agents. An agent files work as a task, and Orbit runs it in a sandboxed worktree with
-  file locks and review gates. Every run ends in a pull request with an audit log. Works with
-  Claude Code, Codex, Grok, Antigravity and Muse.
+  file locks and review gates. Every run ends in a pull request with an audit log. 
   `brew install constellation-works/tap/orbit`
 - **[scribe](https://github.com/constellation-works/scribe)**: a local record of what you asked
   your agents to remember. It holds marked preferences and opted-in sessions from Claude Code,
@@ -21,15 +20,6 @@ tools for working with coding agents. No telemetry.
 - **[canon](https://github.com/constellation-works/canon)**: engineering standards kept as
   versioned rules. Pinned copies are vendored into each repository, and canon reports whether
   each rule is checked, used and worth keeping.
-- **[satellites](https://github.com/constellation-works/satellites)**: general-purpose Rust
-  crates spun out of Orbit.
-- Orbit plugins: [orbit-office](https://github.com/constellation-works/orbit-office) (meetings to
-  to-dos, a cited library),
-  [orbit-research](https://github.com/constellation-works/orbit-research) (reproducible research
-  workflows), [orbit-decision-mail](https://github.com/constellation-works/orbit-decision-mail)
-  (answer held work from your inbox).
-- Work in progress: [nebula](https://github.com/constellation-works/nebula) (idea lineage graph),
-  [orbit-graph](https://github.com/constellation-works/orbit-graph) (code graph indexing).
 
 **Systems projects**
 
