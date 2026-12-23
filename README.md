@@ -26,7 +26,6 @@ tools for working with coding agents. No telemetry.
 | | |
 |---|---|
 | [dsearch](https://github.com/danieljhkim/dsearch) | Distributed search engine: BM25, vector, and hybrid ranking over sharded Lucene indices |
-| [kvDB](https://github.com/danieljhkim/kvDB) | Distributed key-value store in Java with shard routing, replication, and a control plane |
 | [monodev](https://github.com/danieljhkim/monodev) | Reusable dev overlays (agent instructions, scripts, editor config) without polluting git |
 
 **Background:** distributed systems and fault tolerance · search infrastructure (Lucene,
