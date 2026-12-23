@@ -9,14 +9,11 @@ tools for working with coding agents. No telemetry.
 - **[orbit](https://github.com/constellation-works/orbit)**: a local-first software factory for
   AI coding agents. An agent files work as a task, and Orbit runs it in a sandboxed worktree with
   file locks and review gates. Every run ends in a pull request with an audit log. 
-  `brew install constellation-works/tap/orbit`
 - **[scribe](https://github.com/constellation-works/scribe)**: a local record of what you asked
   your agents to remember. It holds marked preferences and opted-in sessions from Claude Code,
   Codex and Antigravity, and one CLI searches them with citations.
-  `npm install -g @orbit-tools/scribe`
 - **[formation](https://github.com/constellation-works/formation)**: runs Claude Code, Codex and
   Antigravity sessions as one crew, with rosters, seat mail and watches.
-  `npm install -g @orbit-tools/formation`
 - **[canon](https://github.com/constellation-works/canon)**: engineering standards kept as
   versioned rules. Pinned copies are vendored into each repository, and canon reports whether
   each rule is checked, used and worth keeping.
